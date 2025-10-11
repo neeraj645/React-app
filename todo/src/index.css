@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@import "tailwindcss";
+
+.heading {
+ font-family: "Indie Flower", cursive;
+}
